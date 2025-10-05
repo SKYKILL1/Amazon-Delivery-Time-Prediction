@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/DS/ML/Amazon Delivery Time Prediction/mlruns/938271961991810036/caa8e321fbf2486ba20da04c5ec449d0/artifacts
+end_time: 1759582056869
+entry_point_name: ''
+experiment_id: '938271961991810036'
+lifecycle_stage: active
+run_id: caa8e321fbf2486ba20da04c5ec449d0
+run_name: CatBoost_Best
+run_uuid: caa8e321fbf2486ba20da04c5ec449d0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759582051132
+status: 3
+tags: []
+user_id: atifa

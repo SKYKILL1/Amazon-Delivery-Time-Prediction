@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/DS/ML/Amazon Delivery Time Prediction/mlruns/938271961991810036/35eb602e090e4325a0e7fb15cf7bfaef/artifacts
+end_time: 1759407244843
+entry_point_name: ''
+experiment_id: '938271961991810036'
+lifecycle_stage: active
+run_id: 35eb602e090e4325a0e7fb15cf7bfaef
+run_name: LinearRegression
+run_uuid: 35eb602e090e4325a0e7fb15cf7bfaef
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759407242396
+status: 3
+tags: []
+user_id: atifa

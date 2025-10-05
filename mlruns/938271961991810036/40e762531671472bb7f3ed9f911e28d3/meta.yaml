@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/DS/ML/Amazon Delivery Time Prediction/mlruns/938271961991810036/40e762531671472bb7f3ed9f911e28d3/artifacts
+end_time: 1759582155468
+entry_point_name: ''
+experiment_id: '938271961991810036'
+lifecycle_stage: active
+run_id: 40e762531671472bb7f3ed9f911e28d3
+run_name: Ensemble Model
+run_uuid: 40e762531671472bb7f3ed9f911e28d3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759582056917
+status: 3
+tags: []
+user_id: atifa

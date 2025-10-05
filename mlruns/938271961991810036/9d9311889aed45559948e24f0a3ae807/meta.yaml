@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/DS/ML/Amazon Delivery Time Prediction/mlruns/938271961991810036/9d9311889aed45559948e24f0a3ae807/artifacts
+end_time: 1759406944199
+entry_point_name: ''
+experiment_id: '938271961991810036'
+lifecycle_stage: active
+run_id: 9d9311889aed45559948e24f0a3ae807
+run_name: GradientBoosting_Best
+run_uuid: 9d9311889aed45559948e24f0a3ae807
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759406857895
+status: 3
+tags: []
+user_id: atifa

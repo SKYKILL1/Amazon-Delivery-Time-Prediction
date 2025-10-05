@@ -1,0 +1,20 @@
+artifact_path: XGBoost_Best
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.8.19
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.3.2
+mlflow_version: 2.17.2
+model_size_bytes: 954731
+model_uuid: 4aadb0b82ab2428cb4b7fd846cdbd81e
+run_id: 11b14f419ac64d9ba70ac4a65c9d34c6
+utc_time_created: '2025-09-29 11:19:42.167668'

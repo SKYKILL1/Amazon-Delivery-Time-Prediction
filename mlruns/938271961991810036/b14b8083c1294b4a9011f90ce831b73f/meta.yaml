@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/DS/ML/Amazon Delivery Time Prediction/mlruns/938271961991810036/b14b8083c1294b4a9011f90ce831b73f/artifacts
+end_time: 1759562082329
+entry_point_name: ''
+experiment_id: '938271961991810036'
+lifecycle_stage: active
+run_id: b14b8083c1294b4a9011f90ce831b73f
+run_name: XGBoost_Best
+run_uuid: b14b8083c1294b4a9011f90ce831b73f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759562077663
+status: 3
+tags: []
+user_id: atifa
